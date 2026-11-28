@@ -1,0 +1,8 @@
+include README.md
+include LICENSE-REVIEW.md
+include SECURITY.md
+include CONTRIBUTING.md
+include requirements.txt
+recursive-include docs *.md
+recursive-include phishguard/static *
+recursive-include data/threat_feeds *.txt

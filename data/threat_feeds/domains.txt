@@ -1,0 +1,1 @@
+# Operator-maintained local indicators only. Empty by default; do not add unverified domains.
